@@ -1,0 +1,8 @@
+# Wokwi config — switch the firmware path to choose which example to simulate.
+# After running `cargo build --release --bin blink` or `--bin button_led`,
+# point both `firmware` and `elf` at the matching binary in target/.
+
+[wokwi]
+version = 1
+firmware = "target/xtensa-esp32-none-elf/release/button_led"
+elf      = "target/xtensa-esp32-none-elf/release/button_led"
