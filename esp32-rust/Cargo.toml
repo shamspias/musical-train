@@ -11,6 +11,10 @@ path = "src/bin/blink.rs"
 name = "button_led"
 path = "src/bin/button_led.rs"
 
+[[bin]]
+name = "button_echo"
+path = "src/bin/button_echo.rs"
+
 [dependencies]
 esp-hal = { version = "0.23.1", features = ["esp32"] }
 esp-backtrace = { version = "0.15.0", features = [
