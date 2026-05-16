@@ -4,5 +4,5 @@
 
 [wokwi]
 version = 1
-firmware = "target/xtensa-esp32-none-elf/release/button_led"
-elf      = "target/xtensa-esp32-none-elf/release/button_led"
+firmware = "target/xtensa-esp32-none-elf/release/blink"
+elf      = "target/xtensa-esp32-none-elf/release/blink"
